@@ -1,7 +1,7 @@
 [[Reactant]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c6aef49fa2528afc773b61d8f0c6cc68b2a378c9"
+git-tree-sha1 = "fb991fb418ef946dd17488dd225c13facdf9b10b"
 gpu = "none"
 gpu_version = "none"
 lazy = true
@@ -10,12 +10,12 @@ mode = "opt"
 os = "linux"
 
     [[Reactant.download]]
-    sha256 = "cc0d5c690079724dfea4b1fc3a2474c78d4f59fb37767418c8736e58bd8d4d4e"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.x86_64-linux-gnu-cxx11-gpu_version+none-gpu+none-mode+opt.tar.xz"
+    sha256 = "f7224c7f7a6bba0d9011052671567c7651014813304dfd9e536e99d785824884"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.x86_64-linux-gnu-cxx11-gpu_version+none-gpu+none-mode+opt.tar.xz"
 [[Reactant]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e53a756f976ccf3b87d064d9feea977105aceab0"
+git-tree-sha1 = "5f50f4096533512220d315286e6e60bbdf2549eb"
 gpu = "none"
 gpu_version = "none"
 lazy = true
@@ -24,11 +24,11 @@ mode = "opt"
 os = "linux"
 
     [[Reactant.download]]
-    sha256 = "80819e05f6e50ff7b0949f92c5501c82f842f9aede7d37ed349a96849e8c1af7"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.aarch64-linux-gnu-cxx11-gpu_version+none-gpu+none-mode+opt.tar.xz"
+    sha256 = "9060a8e2329dc499f97c5ef8386555d6ce061076fe8c768982bad130922157d9"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.aarch64-linux-gnu-cxx11-gpu_version+none-gpu+none-mode+opt.tar.xz"
 [[Reactant]]
 arch = "x86_64"
-git-tree-sha1 = "57d26a5f3cc6c4297d282a2607e7656e6c7d04cc"
+git-tree-sha1 = "f2904ea60016f0cde3cd79a385363bd4b5a7c9f2"
 gpu = "none"
 gpu_version = "none"
 lazy = true
@@ -36,11 +36,11 @@ mode = "opt"
 os = "macos"
 
     [[Reactant.download]]
-    sha256 = "4e1fbc97e64055e0cea5cecb8ff420e488240891b1021cb95428ef0c68e5aa96"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.x86_64-apple-darwin-gpu_version+none-gpu+none-mode+opt.tar.xz"
+    sha256 = "29fa84acf9c88ad1e7c3e1a4cc0b7f28360198a25fb94ae41d2bc36966f9f67d"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.x86_64-apple-darwin-gpu_version+none-gpu+none-mode+opt.tar.xz"
 [[Reactant]]
 arch = "aarch64"
-git-tree-sha1 = "58ae1f4b945b95356dc621d25443b5022568ee97"
+git-tree-sha1 = "5e229eab01328aa4535a4e032253965edc689235"
 gpu = "none"
 gpu_version = "none"
 lazy = true
@@ -48,12 +48,12 @@ mode = "opt"
 os = "macos"
 
     [[Reactant.download]]
-    sha256 = "4bb214ef686511e6a4b9b9bcfa49744f6166a19b8fe889eb883c7df16c5f9fd2"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.aarch64-apple-darwin-gpu_version+none-gpu+none-mode+opt.tar.xz"
+    sha256 = "f29e7509d85f2eae5bdc69bcfe492c71ccc2c4885cb88f729adb2b365606e573"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.aarch64-apple-darwin-gpu_version+none-gpu+none-mode+opt.tar.xz"
 [[Reactant]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e9ad85bb18eca9199885755f0f540297e68056fc"
+git-tree-sha1 = "a5daa2b7622c90470ca00b4076edc6d05d4c3cec"
 gpu = "none"
 gpu_version = "none"
 lazy = true
@@ -61,12 +61,12 @@ mode = "opt"
 os = "windows"
 
     [[Reactant.download]]
-    sha256 = "e391bd6d72190cc7f501f70d5951547430a3002eb9d12a1c0775128910580851"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.x86_64-w64-mingw32-cxx11-gpu_version+none-gpu+none-mode+opt.tar.xz"
+    sha256 = "2cc7e8b7f3fda917bf5fafc8b5b497205db2fcf9add6957ceb2681f721cae2a5"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.x86_64-w64-mingw32-cxx11-gpu_version+none-gpu+none-mode+opt.tar.xz"
 [[Reactant]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f65b7e5db95fa9ed17d9b581c2616371927f0947"
+git-tree-sha1 = "7fbf1b5e9cd5b7118c3392a1cd96ccb8dcb3ccc4"
 gpu = "none"
 gpu_version = "none"
 lazy = true
@@ -75,11 +75,11 @@ mode = "dbg"
 os = "linux"
 
     [[Reactant.download]]
-    sha256 = "5afca334dbb9b87d0f9fe5ab532dd58bd6359717440edf9e6142f230c9802b80"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.x86_64-linux-gnu-cxx11-gpu_version+none-gpu+none-mode+dbg.tar.xz"
+    sha256 = "efc5862706d4c88b819b4edb5cf2af65eb49d318b64a549479823e95c6e6ad7d"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.x86_64-linux-gnu-cxx11-gpu_version+none-gpu+none-mode+dbg.tar.xz"
 [[Reactant]]
 arch = "x86_64"
-git-tree-sha1 = "e45f320e0d1d4ab0491a5d481a4687bb9686940e"
+git-tree-sha1 = "e8f0d6db591336814f48851814d5e35d96e85afb"
 gpu = "none"
 gpu_version = "none"
 lazy = true
@@ -87,11 +87,11 @@ mode = "dbg"
 os = "macos"
 
     [[Reactant.download]]
-    sha256 = "394331dec9b585b88b9cd7caa5a355abb613c35e403e51ff110b66dec9478363"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.x86_64-apple-darwin-gpu_version+none-gpu+none-mode+dbg.tar.xz"
+    sha256 = "122cd76dd823fe8952bfeb8b87482062756f7a7bd8e4aa4522b1ab7dbbdda75b"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.x86_64-apple-darwin-gpu_version+none-gpu+none-mode+dbg.tar.xz"
 [[Reactant]]
 arch = "aarch64"
-git-tree-sha1 = "7ab20e4dc4051dd68eebcb42d01419ebb0a3d242"
+git-tree-sha1 = "f536aac57c426fa85b415d2c327c163b32ca27c5"
 gpu = "none"
 gpu_version = "none"
 lazy = true
@@ -99,12 +99,12 @@ mode = "dbg"
 os = "macos"
 
     [[Reactant.download]]
-    sha256 = "3d2f8b0b224fb807e9aa46c53c10a849c534930a830abdf5b9eb90ffeff2ddda"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.aarch64-apple-darwin-gpu_version+none-gpu+none-mode+dbg.tar.xz"
+    sha256 = "a1f8ec77cff17ff699c6e877c06aa33ce08a91b907863c2980f5b59de8ff0270"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.aarch64-apple-darwin-gpu_version+none-gpu+none-mode+dbg.tar.xz"
 [[Reactant]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "21eb695fb975c84834feee10cc62d53fac1a1a5f"
+git-tree-sha1 = "23d643f064a1775e6d6447c63956350186a1e1d9"
 gpu = "cuda"
 gpu_version = "12.9"
 lazy = true
@@ -113,12 +113,12 @@ mode = "opt"
 os = "linux"
 
     [[Reactant.download]]
-    sha256 = "36b3518c6223aecd674f7554f77fccb21959cab332b75fb52466ea62e7d9cac5"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.x86_64-linux-gnu-cxx11-gpu_version+12.9-gpu+cuda-mode+opt.tar.xz"
+    sha256 = "a59aa0251e900eb7cfac4ea94669d64f342f62e9b9c457e6f2217839e20c6f2f"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.x86_64-linux-gnu-cxx11-gpu_version+12.9-gpu+cuda-mode+opt.tar.xz"
 [[Reactant]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a9dd15b783d379c8387469342a209242094dfef0"
+git-tree-sha1 = "23a105344acc2fc1551f03975eca1b8537c0e032"
 gpu = "cuda"
 gpu_version = "12.9"
 lazy = true
@@ -127,12 +127,12 @@ mode = "opt"
 os = "linux"
 
     [[Reactant.download]]
-    sha256 = "e4322ff4129f17ec17026db054e9f35e86470f548ee6686f3b32c914342e0b49"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.aarch64-linux-gnu-cxx11-gpu_version+12.9-gpu+cuda-mode+opt.tar.xz"
+    sha256 = "8488af4d498ec1c0380daf01405b644325b77b851acad70be522cac31d9cbb94"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.aarch64-linux-gnu-cxx11-gpu_version+12.9-gpu+cuda-mode+opt.tar.xz"
 [[Reactant]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bcbb3809586ba35085078b4843adc233c50bba37"
+git-tree-sha1 = "e9c3e16beec03861bc91139e9f8ef699e8d89e30"
 gpu = "cuda"
 gpu_version = "13.1"
 lazy = true
@@ -141,12 +141,12 @@ mode = "opt"
 os = "linux"
 
     [[Reactant.download]]
-    sha256 = "7923e5d3cae97777146e5ba49c6d08a7aef7ef21336fc9b1d62fac42ef3566af"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.x86_64-linux-gnu-cxx11-gpu_version+13.1-gpu+cuda-mode+opt.tar.xz"
+    sha256 = "c9d55d6e91d340dbd32cf8d4991dc99adb70d94bbc5b9d6ba64e26de5dc05a53"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.x86_64-linux-gnu-cxx11-gpu_version+13.1-gpu+cuda-mode+opt.tar.xz"
 [[Reactant]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2e2bc387b9a316302fc9f44db9982b3f978f467b"
+git-tree-sha1 = "2cbf4d43f7293e296135cb325ac0f8694cccd495"
 gpu = "cuda"
 gpu_version = "13.1"
 lazy = true
@@ -155,12 +155,12 @@ mode = "opt"
 os = "linux"
 
     [[Reactant.download]]
-    sha256 = "b59e4f4dfd86d82cab219f89b09ea603fbf01f5b451909cdd17e82abc8eb0a2f"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.aarch64-linux-gnu-cxx11-gpu_version+13.1-gpu+cuda-mode+opt.tar.xz"
+    sha256 = "87b1da6cabf65d9c07721d630835c3ee1d541b4b652c4b7de87a051d48ac4b89"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.aarch64-linux-gnu-cxx11-gpu_version+13.1-gpu+cuda-mode+opt.tar.xz"
 [[Reactant]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ec2cce66120be7c4e09049b21c067a4d5da59397"
+git-tree-sha1 = "e1fff2ece5c92b626d37f30ae914f54c71e38845"
 gpu = "rocm"
 gpu_version = "10.2"
 lazy = true
@@ -169,5 +169,5 @@ mode = "opt"
 os = "linux"
 
     [[Reactant.download]]
-    sha256 = "31b7cd52a6a977fed5532b116d12a72d17f34421a6d3e80567eaa7fac414d5ca"
-    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.475+0/Reactant.v0.0.475.x86_64-linux-gnu-cxx11-gpu_version+10.2-gpu+rocm-mode+opt.tar.xz"
+    sha256 = "2c72ba3e0c40ee2b7841b8783ff8e6396b8f05285ff3067dd2d138ead7ccabd0"
+    url = "https://github.com/EnzymeAD/Reactant_jll.jl/releases/download/Reactant-v0.0.476+0/Reactant.v0.0.476.x86_64-linux-gnu-cxx11-gpu_version+10.2-gpu+rocm-mode+opt.tar.xz"
